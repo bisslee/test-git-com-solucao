@@ -1,1 +1,12 @@
-<Solution />
+<Solution>
+  <Folder Name="/docs/">
+    <File Path="../README.md" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/SolucaoZero.Domain/SolucaoZero.Domain.csproj" />
+    <Project Path="src/SolucaoZero.Manager/SolucaoZero.Manager.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/SolucaoZero.UnitTests/SolucaoZero.UnitTests.csproj" />
+  </Folder>
+</Solution>
