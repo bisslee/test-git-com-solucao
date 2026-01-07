@@ -1,6 +1,12 @@
 <Solution>
+  <Folder Name="/docs/">
+    <File Path="../README.md" />
+  </Folder>
   <Folder Name="/src/">
     <Project Path="src/SolucaoZero.Domain/SolucaoZero.Domain.csproj" />
     <Project Path="src/SolucaoZero.Exec/SolucaoZero.Exec.csproj" />
+  </Folder>
+  <Folder Name="/test/">
+    <Project Path="tests/SolucaoZero.UnitTest/SolucaoZero.UnitTest.csproj" />
   </Folder>
 </Solution>
